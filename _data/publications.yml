@@ -6,6 +6,58 @@
 #             is clicked to enlarge. zoom: false turns click-to-enlarge off for a paper (e.g. a logo thumbnail).
 # links:  "Paper", "Project", "Code", "Model" get matching icons automatically.
 
+- title: "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents"
+  short: PyRUA-Dex
+  series: PyRUA-Lean
+  year: 2026
+  venue: Preprint
+  selected: false
+  image: publication_preview/pyrua-dex.jpg
+  image_full: publication_preview/pyrua-dex-full.jpg
+  summary: >-
+    Coding agents learn dexterous bimanual manipulation as frozen programmatic policies via parallel exploration and
+    refinement, with no demonstrations or test-time LLM: reaching SOTA on Bench2Dex (72.9), 81.0% on DexJoCo under
+    full randomization, and real-world 22-DoF piano and calligraphy.
+  authors:
+    - name: Feixiang Ruan
+      url: https://vme0522.github.io/
+      mark: "*"
+    - name: Guodong Lv
+      mark: "*"
+    - name: Kewei Zhang
+      url: https://xiwen1.github.io/
+      mark: "*"
+    - name: Wenbo Huang
+      mark: "*"
+    - name: Yintianrun Zhang
+    - name: Qiang Wang
+    - name: Ruiyang Si
+      me: true
+    - name: Shunyu Yang
+    - name: Shulong Jiang
+    - name: Weicheng Duan
+    - name: Rui Ni
+    - name: Jianxin Bi
+    - name: Lekai Wang
+    - name: Yuze Fan
+    - name: Haobo Li
+    - name: Zeliang Fu
+    - name: Jiankun Zhang
+    - name: Duomin Wang
+      url: https://dorniwang.github.io/
+    - name: Enze Xie
+      url: https://xieenze.github.io/
+    - name: Daquan Zhou
+      url: https://zhoudaquan.github.io/homepage.io/index.html
+      mark: "†"
+  links:
+    - name: Paper
+      url: https://arxiv.org/abs/2611.33144
+    - name: Project
+      url: https://vme0522.github.io/PyRUA-Dex/
+    - name: Code
+      url: https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex
+
 - title: "Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement"
   short: RSIJudge
   series: PyRUA-Lean
@@ -115,6 +167,7 @@
     - name: Yintianrun Zhang
     - name: Yufan Deng
     - name: Enze Xie
+      url: https://xieenze.github.io/
     - name: Daquan Zhou
       url: https://zhoudaquan.github.io/homepage.io/index.html
       mark: "†"
