@@ -42,6 +42,12 @@ My journey in computer science began with competitive programming, which gave me
 {% for pub in site.data.publications %}{% if pub.selected %}{% unless pub.series %}{% include pub_card.liquid pub=pub %}{% endunless %}{% endif %}{% endfor %}
 </div>
 
+## Open-Source Projects
+
+<div class="home-pubs">
+{% for project in site.data.projects %}{% include project_card.liquid project=project %}{% endfor %}
+</div>
+
 ## Education
 
 <div class="home-list">

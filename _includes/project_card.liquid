@@ -1,0 +1,96 @@
+{% assign project = include.project %}
+<div class="home-pub home-project">
+  {% if project.image %}
+    {% assign zoomable = true %}
+    {% if project.zoom == false %}
+      {% assign zoomable = false %}
+    {% endif %}
+    <div class="home-pub-thumb{% if zoomable %} home-pub-thumb--zoom{% endif %}">
+      <img
+        src="{{ project.image | prepend: '/assets/img/' | relative_url }}"
+        alt="{{ project.short | default: project.title }}"
+        loading="lazy"
+        {% if zoomable %}
+          data-zoomable
+          {% if project.image_full %}
+            data-zoom-src="{{ project.image_full | prepend: '/assets/img/' | relative_url }}"
+          {% endif %}
+        {% endif %}
+      >
+    </div>
+  {% endif %}
+  <div class="home-pub-body">
+    <h3>
+      {% assign title_url = project.url | default: project.links[0].url %}
+      {% if title_url %}
+        <a href="{{ title_url }}" target="_blank" rel="noopener noreferrer">{{ project.title }}</a>
+      {% else %}
+        {{ project.title }}
+      {% endif %}
+    </h3>
+    {% if project.role or project.year %}
+      <p class="home-pub-meta">
+        {% if project.role %}<span class="home-pub-venue">{{ project.role }}</span>{% endif %}
+        {% if project.role and project.year %}<span class="home-pub-dot">·</span>{% endif %}
+        {% if project.year %}{{ project.year }}{% endif %}
+      </p>
+    {% endif %}
+    {% if project.summary %}
+      <p class="home-pub-summary">{{ project.summary }}</p>
+    {% endif %}
+    {% if project.links or project.github %}
+      <div class="pub-actions">
+        {% for l in project.links %}
+          {% assign key = l.name | downcase %}
+          {% case key %}
+            {% when 'paper', 'arxiv', 'pdf' %}
+              {% assign icon = 'fa-regular fa-file-lines' %}
+            {% when 'project', 'page', 'website', 'project page' %}
+              {% assign icon = 'fa-solid fa-globe' %}
+            {% when 'code' %}
+              {% assign icon = 'fa-solid fa-code' %}
+            {% when 'github' %}
+              {% assign icon = 'fa-brands fa-github' %}
+            {% when 'blog', 'post' %}
+              {% assign icon = 'fa-solid fa-book-open' %}
+            {% when 'model', 'huggingface', 'hf' %}
+              {% assign icon = 'hf' %}
+            {% when 'dataset', 'data' %}
+              {% assign icon = 'fa-solid fa-database' %}
+            {% when 'video' %}
+              {% assign icon = 'fa-solid fa-play' %}
+            {% else %}
+              {% assign icon = 'fa-solid fa-link' %}
+          {% endcase %}
+          {% if l.icon %}
+            {% assign icon = l.icon %}
+          {% endif %}
+          <a class="pub-action" href="{{ l.url }}" target="_blank" rel="noopener noreferrer">
+            {%- if icon == 'hf' -%}
+              <span class="pub-action-emoji" aria-hidden="true">🤗</span>
+            {%- else -%}
+              <i class="{{ icon }}" aria-hidden="true"></i>
+            {%- endif -%}
+            {{ l.name }}
+          </a>
+        {% endfor %}
+        {% if project.github %}
+          <a
+            class="pub-star"
+            href="https://github.com/{{ project.github }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Star {{ project.github }} on GitHub"
+          >
+            <img
+              src="https://img.shields.io/github/stars/{{ project.github }}?style=social"
+              alt="GitHub stars for {{ project.github }}"
+              height="20"
+              loading="lazy"
+            >
+          </a>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</div>
