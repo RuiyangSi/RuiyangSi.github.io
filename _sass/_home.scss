@@ -736,6 +736,17 @@ html[data-theme="dark"] .pub-star img {
   margin: 1.1rem 0 0.4rem;
 }
 
+// Featured papers: a hairline between them, since the cards themselves are borderless inside the block
+.pub-series-leads {
+  display: grid;
+  gap: 1.1rem;
+
+  > .home-pub + .home-pub {
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--home-border);
+  }
+}
+
 // Theme toggle: show only two states — a moon in light mode, a sun in dark mode
 #light-toggle-system,
 #light-toggle-dark,

@@ -1,10 +1,14 @@
 {% comment %}
-  One research line from _data/series.yml: the lead paper up front, the rest folded underneath.
+  One research line from _data/series.yml: the lead papers up front, the rest folded underneath.
 {% endcomment %}
 {% assign series = include.series %}
 {% assign series_members = site.data.publications | where: 'series', series.name %}
-{% assign series_lead = series_members | where: 'short', series.lead | first %}
-{% assign series_rest = series_members | where_exp: 'p', 'p.short != series.lead' %}
+{% assign series_rest = '' | split: '' %}
+{% for p in series_members %}
+  {% unless series.leads contains p.short %}
+    {% assign series_rest = series_rest | push: p %}
+  {% endunless %}
+{% endfor %}
 <section class="pub-series" aria-label="{{ series.name }} series">
   <h3 class="pub-series-name">
     {{ series.name }}
@@ -14,9 +18,14 @@
     <p class="pub-series-desc">{{ series.description }}</p>
   {% endif %}
 
-  {% if series_lead %}
-    {% include pub_card.liquid pub=series_lead in_series=true %}
-  {% endif %}
+  <div class="pub-series-leads">
+    {% for lead_short in series.leads %}
+      {% assign series_lead = series_members | where: 'short', lead_short | first %}
+      {% if series_lead %}
+        {% include pub_card.liquid pub=series_lead in_series=true %}
+      {% endif %}
+    {% endfor %}
+  </div>
 
   {% if series_rest.size > 0 %}
     <details class="pub-series-more">

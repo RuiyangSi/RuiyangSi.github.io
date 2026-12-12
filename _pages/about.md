@@ -20,6 +20,14 @@ My journey in computer science began with competitive programming, which gave me
 
 <ul class="home-news">
   <li>
+    <span class="home-news-date">2026-12</span>
+    <span>Released <strong>PyRUA-Coder 1.0</strong>, an open 27B robot-use agent trained only in simulation that beats GPT-6 Astra on LIBERO and RoboDojo in real time (~1 s per turn) and runs zero-shot on an unseen dual-arm robot. Featured by <a href="https://mp.weixin.qq.com/s/5k6B1vtuELwMsdtP31m1IA" target="_blank" rel="noopener noreferrer">机器之心</a>.
+      <a href="https://arxiv.org/abs/2612.17172" target="_blank" rel="noopener noreferrer">[paper]</a>
+      <a href="https://dagroup-pku.github.io/PyRUA-Lean/coder/" target="_blank" rel="noopener noreferrer">[project]</a>
+      <a href="https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder" target="_blank" rel="noopener noreferrer">[code]</a>
+    </span>
+  </li>
+  <li>
     <span class="home-news-date">2026-10</span>
     <span>Released <strong>PyRUA-Lean</strong>, a token-efficient robot-use agent harness with higher success and stronger generalization, ranked #1 on both the <a href="https://robodojo-benchmark.com/leaderboard" target="_blank" rel="noopener noreferrer">RoboDojo</a> and <a href="https://robocoliseum.ai/leaderboard" target="_blank" rel="noopener noreferrer">RoboColiseum</a> leaderboards.
       <a href="https://arxiv.org/abs/2610.01939" target="_blank" rel="noopener noreferrer">[paper]</a>

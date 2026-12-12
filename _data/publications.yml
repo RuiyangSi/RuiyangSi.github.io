@@ -6,9 +6,67 @@
 #             is clicked to enlarge. zoom: false turns click-to-enlarge off for a paper (e.g. a logo thumbnail).
 # links:  "Paper", "Project", "Code", "Model" get matching icons automatically.
 
+- title: "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+  short: PyRUA-Coder
+  series: PyRUA
+  github: DAGroup-PKU/PyRUA-Lean
+  year: 2026
+  venue: Preprint
+  selected: true
+  image: publication_preview/pyrua-coder.jpg
+  image_full: publication_preview/pyrua-coder-full.png
+  summary: >-
+    A 27B robot-use agent built on Code as Action, where executable code unifies reasoning, semantics and math in one
+    representation. Trained only in simulation, it runs in real time and works zero-shot across unseen tasks,
+    environments, objects and embodiments.
+  authors:
+    - name: Ruiyang Si
+      me: true
+      mark: "*"
+    - name: Guodong Lv
+      mark: "*"
+    - name: Jiayu Huang
+      mark: "*"
+    - name: Haoqing Wang
+      url: https://hqhq1025.github.io/
+    - name: Xiaoyi Zhang
+    - name: Kewei Zhang
+      url: https://xiwen1.github.io/
+    - name: Feixiang Ruan
+      url: https://vme0522.github.io/
+    - name: Yintianrun Zhang
+    - name: Yufan Deng
+    - name: Yichen Liu
+    - name: Xu Huang
+    - name: Ye Huang
+    - name: Yihao Zhang
+    - name: Hao Chen
+    - name: Shukai Gong
+    - name: Duomin Wang
+      url: https://dorniwang.github.io/
+    - name: Haiwen Feng
+      url: https://havenfeng.github.io/
+    - name: Xiuyu Li
+      url: https://xiuyuli.com/
+    - name: Zhen Dong
+      url: https://dong-zhen.com/
+    - name: Daquan Zhou
+      url: https://zhoudaquan.github.io/homepage.io/index.html
+      mark: "†"
+  links:
+    - name: Paper
+      url: https://arxiv.org/abs/2612.17172
+    - name: Project
+      url: https://dagroup-pku.github.io/PyRUA-Lean/coder/
+    - name: Code
+      url: https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder
+    - name: 机器之心
+      url: https://mp.weixin.qq.com/s/5k6B1vtuELwMsdtP31m1IA
+      icon: fa-regular fa-newspaper
+
 - title: "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents"
   short: PyRUA-Dex
-  series: PyRUA-Lean
+  series: PyRUA
   year: 2026
   venue: Preprint
   selected: false
@@ -60,7 +118,7 @@
 
 - title: "Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement"
   short: RSIJudge
-  series: PyRUA-Lean
+  series: PyRUA
   year: 2026
   venue: Preprint
   selected: false
@@ -99,7 +157,7 @@
 
 - title: "PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World"
   short: PyRUA-REAL
-  series: PyRUA-Lean
+  series: PyRUA
   year: 2026
   venue: Preprint
   selected: false
@@ -137,7 +195,7 @@
 
 - title: "PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data"
   short: PyRUA-DataFarm
-  series: PyRUA-Lean
+  series: PyRUA
   year: 2026
   venue: Preprint
   selected: false
@@ -202,8 +260,7 @@
 
 - title: "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens"
   short: PyRUA-Lean
-  series: PyRUA-Lean
-  github: DAGroup-PKU/PyRUA-Lean
+  series: PyRUA
   year: 2026
   venue: Technical Report
   selected: true
