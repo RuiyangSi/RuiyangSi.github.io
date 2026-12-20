@@ -35,6 +35,8 @@ layout: default
           >
             {%- if s.icon -%}
               <i class="{{ s.icon }}"></i>
+            {%- elsif s.svg -%}
+              {% include icons/{{ s.svg }}.svg %}
             {%- else -%}
               <span class="home-social-text">{{ s.name }}</span>
             {%- endif -%}
@@ -42,14 +44,16 @@ layout: default
         {% endfor %}
       </div>
 
-      <div class="home-card">
-        <h3>Research Interests</h3>
-        <ul>
-          {% for item in profile.interests %}
-            <li>{{ item }}</li>
-          {% endfor %}
-        </ul>
-      </div>
+      {% if profile.interests and profile.interests.size > 0 %}
+        <div class="home-card">
+          <h3>Research Interests</h3>
+          <ul>
+            {% for item in profile.interests %}
+              <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
     </div>
   </aside>
 

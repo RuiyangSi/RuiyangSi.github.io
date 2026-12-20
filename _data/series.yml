@@ -1,11 +1,11 @@
 # Research lines shown as one block at the top of "Selected Publications" on the homepage.
 # A paper joins a line with `series: <name>` in _data/publications.yml.
-# `leads` lists the `short` names of the featured papers, shown in that order; the other papers in the line are
-# folded under them.
+# `leads` lists the `short` names of the featured papers shown in the series block.
+# Optional `github` (owner/repo) adds a live GitHub star badge to the series header.
 # Optional `description` (may contain HTML) is shown under the title.
 
 - name: PyRUA
-  full_name: Python for Robot-Use Agents
+  github: DAGroup-PKU/PyRUA-Lean
   leads:
     - PyRUA-Coder
     - PyRUA-Lean

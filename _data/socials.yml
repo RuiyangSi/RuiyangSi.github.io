@@ -49,10 +49,9 @@ scholar_userid: zrpw-ysAAAAJ # your Google Scholar ID
 # wikidata_id: # your wikidata id
 # wikipedia_id: # your wikipedia id (Case sensitive)
 # work_url: # work page URL
-# x_username: # your X handle
+x_username: RuiyangSi # your X handle
 # youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 # zotero_username: # your zotero username
-# custom_social: # can be any name here other than the ones already defined above
-#   logo: # can be png, svg, jpg
-#   title: Custom Social
-#   url:
+xiaohongshu:
+  title: Xiaohongshu
+  url: https://www.xiaohongshu.com/user/profile/634d8303000000001901d35a

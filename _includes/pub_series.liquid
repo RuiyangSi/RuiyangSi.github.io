@@ -1,19 +1,33 @@
 {% comment %}
-  One research line from _data/series.yml: the lead papers up front, the rest folded underneath.
+  One research line from _data/series.yml: shows the featured lead papers inside a series block.
 {% endcomment %}
 {% assign series = include.series %}
 {% assign series_members = site.data.publications | where: 'series', series.name %}
-{% assign series_rest = '' | split: '' %}
-{% for p in series_members %}
-  {% unless series.leads contains p.short %}
-    {% assign series_rest = series_rest | push: p %}
-  {% endunless %}
-{% endfor %}
-<section class="pub-series" aria-label="{{ series.name }} series">
-  <h3 class="pub-series-name">
-    {{ series.name }}
-    <span class="pub-series-full">{{ series.full_name }}</span>
-  </h3>
+<section class="pub-series" aria-label="{{ series.name }} Series">
+  <div class="pub-series-head">
+    <h3 class="pub-series-name">
+      {{ series.name }} Series
+      {%- if series.full_name %}
+        <span class="pub-series-full">{{ series.full_name }}</span>
+      {%- endif %}
+    </h3>
+    {% if series.github %}
+      <a
+        class="pub-star"
+        href="https://github.com/{{ series.github }}"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Star {{ series.github }} on GitHub"
+      >
+        <img
+          src="https://img.shields.io/github/stars/{{ series.github }}?style=social"
+          alt="GitHub stars for {{ series.github }}"
+          height="20"
+          loading="lazy"
+        >
+      </a>
+    {% endif %}
+  </div>
   {% if series.description %}
     <p class="pub-series-desc">{{ series.description }}</p>
   {% endif %}
@@ -22,25 +36,12 @@
     {% for lead_short in series.leads %}
       {% assign series_lead = series_members | where: 'short', lead_short | first %}
       {% if series_lead %}
-        {% include pub_card.liquid pub=series_lead in_series=true %}
+        {% assign hide_gh = false %}
+        {% if series.github and series_lead.github == series.github %}
+          {% assign hide_gh = true %}
+        {% endif %}
+        {% include pub_card.liquid pub=series_lead in_series=true featured=true hide_github=hide_gh %}
       {% endif %}
     {% endfor %}
   </div>
-
-  {% if series_rest.size > 0 %}
-    <details class="pub-series-more">
-      <summary>
-        <span class="pub-series-toggle">
-          <span class="when-closed">Show {{ series_rest.size }} follow-up works</span>
-          <span class="when-open">Hide follow-up works</span>
-          <i class="fa-solid fa-chevron-down pub-series-chevron" aria-hidden="true"></i>
-        </span>
-      </summary>
-      <div class="pub-series-list">
-        {% for p in series_rest %}
-          {% include pub_card.liquid pub=p compact=true in_series=true %}
-        {% endfor %}
-      </div>
-    </details>
-  {% endif %}
 </section>

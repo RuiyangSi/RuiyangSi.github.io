@@ -2,10 +2,6 @@
 avatar: avatar.jpg
 affiliation: Peking University
 
-interests:
-  - Agents
-  - Robotics
-
 socials:
   - name: Email
     icon: fa-solid fa-envelope
@@ -16,6 +12,12 @@ socials:
   - name: GitHub
     icon: fa-brands fa-github
     url: https://github.com/RuiyangSi
+  - name: X
+    icon: fa-brands fa-x-twitter
+    url: https://x.com/RuiyangSi
+  - name: Xiaohongshu
+    svg: xiaohongshu
+    url: https://www.xiaohongshu.com/user/profile/634d8303000000001901d35a
   - name: WeChat
     icon: fa-brands fa-weixin
     url: "#"

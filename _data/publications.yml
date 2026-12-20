@@ -6,6 +6,123 @@
 #             is clicked to enlarge. zoom: false turns click-to-enlarge off for a paper (e.g. a logo thumbnail).
 # links:  "Paper", "Project", "Code", "Model" get matching icons automatically.
 
+- title: "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
+  short: ESPA
+  github: DAGroup-PKU/ESPA
+  year: 2026
+  venue: Preprint
+  selected: false
+  image: publication_preview/espa.png
+  image_full: publication_preview/espa-full.png
+  summary: >-
+    An efficient, secure on-device personal assistant that runs a 1.6T-parameter model on a 24 GB laptop GPU and a
+    748B model on a 12 GB phone via tiered expert caching (LUMI), Log-Structured Context, and FusedSearch, with
+    sandboxed user-authorized network access.
+  authors:
+    - name: Zhixuan Liu
+      mark: "*"
+    - name: Ziyue Xu
+      mark: "*"
+    - name: Yixing Zhang
+      mark: "*"
+    - name: Zhuoyu Wu
+      mark: "*"
+    - name: Yufan Deng
+    - name: Ruiyang Si
+      me: true
+    - name: Kewei Zhang
+      url: https://xiwen1.github.io/
+    - name: Zhen Dong
+      url: https://dong-zhen.com/
+    - name: Yuqi Su
+      mark: "†"
+    - name: Daquan Zhou
+      url: https://zhoudaquan.github.io/homepage.io/index.html
+      mark: "†"
+  links:
+    - name: Paper
+      url: https://arxiv.org/abs/2612.29160
+    - name: Project
+      url: https://dagroup-pku.github.io/ESPAxLUMI.github.io/
+    - name: Code
+      url: https://github.com/DAGroup-PKU/ESPA
+    - name: "HF Daily Paper #3"
+      url: https://huggingface.co/papers/2612.29160
+      icon: hf
+
+- title: "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
+  short: PixVerse-Omni
+  github: DAGroup-PKU/PixVerse-Omni
+  year: 2026
+  venue: Technical Report
+  selected: false
+  image: publication_preview/pixverse-omni.jpg
+  image_full: publication_preview/pixverse-omni-full.jpg
+  summary: >-
+    PixVerse-Omni natively generates 90-second 2K videos from text, images, video, and audio references in one unified
+    backbone with Flow-Adaptive Sparse Attention and Pix-MoE, ranking #1 in both text-to-video tracks on Artificial
+    Analysis and top-2 across all four video tracks.
+  authors:
+    - name: Lionel Deng
+      mark: "*"
+    - name: Muyuan Lin
+      mark: "*"
+    - name: Jason Chen
+    - name: Muyao Chen
+    - name: Xiran Chen
+    - name: Yinuo Chen
+    - name: Jingyi Chi
+    - name: Xinyue Deng
+    - name: Yuanshu Hu
+    - name: Henry Huang
+    - name: Yuchen Jia
+    - name: Zeyu Jiang
+    - name: Power Law
+    - name: Nan Li
+    - name: Wenxi Li
+    - name: Xiaoyu Li
+    - name: Jack Lin
+    - name: Chengyu Liu
+    - name: Ethan Liu
+    - name: Jingyi Liu
+    - name: Xiaoran Liu
+    - name: Yiran Liu
+    - name: Yuanxi Luo
+    - name: Jensen Ma
+    - name: Zhixia Pan
+    - name: Zimo Qu
+    - name: Yuchen Ren
+    - name: Limpid Si
+      me: true
+    - name: Jasper Tian
+    - name: Ruoxi Tian
+    - name: Chenyu Wang
+    - name: Xuanchen Wang
+    - name: Yiran Wang
+    - name: Chenxi Xu
+    - name: Zimo Xu
+    - name: Yiran Ye
+    - name: Kevin Zhang
+    - name: Ryan Zhang
+    - name: Zixuan Zhang
+    - name: Jingran Zhou
+    - name: Snow Yuri
+    - name: Daquan Zhou
+      url: https://zhoudaquan.github.io/homepage.io/index.html
+      mark: "†"
+    - name: Changhu Wang
+      mark: "†"
+  links:
+    - name: Paper
+      url: https://arxiv.org/abs/2612.25958
+    - name: Project
+      url: https://app.pixverse.ai/
+    - name: Code
+      url: https://github.com/DAGroup-PKU/PixVerse-Omni
+    - name: "HF Daily Paper #2"
+      url: https://huggingface.co/papers/2612.25958
+      icon: hf
+
 - title: "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
   short: PyRUA-Coder
   series: PyRUA
@@ -60,6 +177,9 @@
       url: https://dagroup-pku.github.io/PyRUA-Lean/coder/
     - name: Code
       url: https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder
+    - name: "HF Daily Paper #2"
+      url: https://huggingface.co/papers/2612.17172
+      icon: hf
     - name: 机器之心
       url: https://mp.weixin.qq.com/s/5k6B1vtuELwMsdtP31m1IA
       icon: fa-regular fa-newspaper
@@ -264,7 +384,8 @@
   year: 2026
   venue: Technical Report
   selected: true
-  image: publication_preview/pyrua-lean.svg
+  image: publication_preview/pyrua-lean.png
+  image_full: publication_preview/pyrua-lean-full.png
   summary: >-
     A token-efficient robot-use agent harness: the agent chains robot primitives in Python cells, reaching higher
     success with 65% fewer input tokens and generalizing better to unseen tasks. Ranked #1 on the RoboDojo and

@@ -1,5 +1,5 @@
 {% assign pub = include.pub %}
-<div class="home-pub{% if include.compact %} home-pub--compact{% endif %}">
+<div class="home-pub{% if include.compact %} home-pub--compact{% endif %}{% if include.brief %} home-pub--brief{% endif %}{% if include.featured %} home-pub--featured{% endif %}">
   {% if pub.image %}
     {% comment %}
       Click-to-enlarge (medium-zoom). Nothing is added inside the frame: the hover hint is a CSS ::after on the frame,
@@ -23,6 +23,18 @@
       >
     </div>
   {% endif %}
+  {% comment %}
+    The GitHub star badge normally trails the buttons; a paper with 5+ buttons would push it onto a line of its own,
+    so it moves up next to the venue/year instead.
+  {% endcomment %}
+  {% assign show_star = false %}
+  {% if pub.github and include.hide_github != true %}
+    {% assign show_star = true %}
+  {% endif %}
+  {% assign star_in_meta = false %}
+  {% if show_star and pub.links.size >= 5 %}
+    {% assign star_in_meta = true %}
+  {% endif %}
   <div class="home-pub-body">
     <h3>
       <a href="{{ pub.links[0].url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>
@@ -45,10 +57,26 @@
       <span class="home-pub-dot">·</span>
       {{ pub.year }}
       {% if pub.series and include.in_series == null %}
-        <span class="pub-tag pub-tag--series">{{ pub.series }} series</span>
+        <span class="pub-tag pub-tag--series">{{ pub.series }} Series</span>
+      {% endif %}
+      {% if star_in_meta %}
+        <a
+          class="pub-star pub-star--meta"
+          href="https://github.com/{{ pub.github }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Star {{ pub.github }} on GitHub"
+        >
+          <img
+            src="https://img.shields.io/github/stars/{{ pub.github }}?style=social"
+            alt="GitHub stars for {{ pub.github }}"
+            height="20"
+            loading="lazy"
+          >
+        </a>
       {% endif %}
     </p>
-    {% if pub.summary %}
+    {% if pub.summary and include.brief != true %}
       <p class="home-pub-summary">{{ pub.summary }}</p>
     {% endif %}
     <div class="pub-actions">
@@ -82,7 +110,7 @@
           {{ l.name }}
         </a>
       {% endfor %}
-      {% if pub.github %}
+      {% if show_star and star_in_meta == false %}
         <a
           class="pub-star"
           href="https://github.com/{{ pub.github }}"
