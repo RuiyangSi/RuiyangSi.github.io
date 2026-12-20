@@ -30,8 +30,12 @@
     </h3>
     {% if project.role or project.year %}
       <p class="home-pub-meta">
-        {% if project.role %}<span class="home-pub-venue">{{ project.role }}</span>{% endif %}
-        {% if project.role and project.year %}<span class="home-pub-dot">·</span>{% endif %}
+        {% if project.role -%}
+          <span class="home-pub-venue">{{ project.role }}</span>
+        {%- endif %}
+        {% if project.role and project.year -%}
+          <span class="home-pub-dot">·</span>
+        {%- endif %}
         {% if project.year %}{{ project.year }}{% endif %}
       </p>
     {% endif %}
