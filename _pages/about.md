@@ -14,10 +14,10 @@ My journey in computer science began with competitive programming, which gave me
 
 <ul class="home-interests">
   <li><strong>Efficient Agent Training</strong> — Developing scalable training paradigms to obtain stronger agent models with higher compute efficiency.</li>
-  <li><strong>Computer- and Robot-Use Agents</strong> — Building real-time, generalizable agents that operate reliably across both digital and physical worlds.</li>
+  <li><strong>Computer- and Robot-Use Agents</strong> — Building real-time, generalizable agents that operate reliably across digital interfaces and physical environments.</li>
 </ul>
 
-My long-term goal is to build **scalable, compute-efficient agents** that learn continuously from interaction and bridge digital intelligence with physical action.
+My long-term goal is to build **scalable, compute-efficient agents** toward achieving **AGI across both the digital and physical worlds**.
 
 <div class="home-notice">
   I am always happy to meet new friends and collaborators. Feel free to reach out via email at <a href="mailto:ruiyangsi0329@gmail.com">ruiyangsi0329@gmail.com</a> or add me on <a href="#" class="wechat-open">WeChat</a>.
